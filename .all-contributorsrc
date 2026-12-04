@@ -1120,6 +1120,15 @@
       "contributions": [
         "bug"
       ]
+    },
+    {
+      "login": "PavloHalk",
+      "name": "Pavlo Halkovskyi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/130452721?v=4",
+      "profile": "https://github.com/PavloHalk",
+      "contributions": [
+        "bug"
+      ]
     }
   ],
   "commitType": "docs",
